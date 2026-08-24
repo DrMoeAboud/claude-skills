@@ -1,0 +1,8 @@
+Holder,Security Type,Shares (or Instrument),Investment,Ownership % (FD),Notes
+Founder A,Common,4000000,,32.0,4yr vesting / 1yr cliff
+Founder B,Common,4000000,,32.0,4yr vesting / 1yr cliff
+ESOP (existing),Options (pool),1000000,,8.0,Reserved
+ESOP (new pool),Options (pool),1000000,,8.0,Pre-money top-up
+Seed Investor 1,Seed Preferred,1500000,1200000,12.0,1x non-participating
+Seed Investor 2,Seed Preferred,1000000,800000,8.0,Pro-rata rights
+TOTAL,,12500000,2000000,100.0,Post-money 10000000

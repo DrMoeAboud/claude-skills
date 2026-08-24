@@ -1,0 +1,12 @@
+{
+  "name": "veridex-advisory-legal",
+  "description": "VeriDex Advisory — Legal. Corporate/startup legal, tax, and securities structuring practitioner. Use when structuring a new venture or investment vehicle, choosing an entity or jurisdiction, planning founder/investor equity and tax, designing a fundraise (SAFE, convertible, priced round, PPM), or producing a structured legal opinion with artifacts. Global scope (Canada home base; US/Delaware, UK, EU, Singapore, UAE, BVI/Cayman). 7 stdlib Python tools, 8 references, 7 templates. Not legal advice.",
+  "version": "2.3.0",
+  "author": {
+    "name": "VeriDex Advisory — Legal (Mohamed Aboud, Managing Partner)"
+  },
+  "homepage": "https://github.com/drmoeaboud/claude-skills/tree/main/veridex-advisory-legal",
+  "repository": "https://github.com/drmoeaboud/claude-skills",
+  "license": "MIT",
+  "skills": "./skills"
+}
